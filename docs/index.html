@@ -3,19 +3,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Evil Genius 日本語化パッチ | Steam版・初代</title>
-<meta name="description" content="初代 Evil Genius の非公式日本語化パッチ。用語集改訂版のダウンロード、導入ガイド、ソースコードを掲載。">
+<meta name="description" content="初代 Evil Genius の非公式日本語化パッチ。フォルダー配置版のダウンロード、導入ガイド、ソースコードを掲載。">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f7f3e7;color:#102c30;font:16px/1.9 'Yu Gothic',Meiryo,sans-serif}a{color:inherit;text-underline-offset:4px}main,nav,section,footer{max-width:1120px;margin:auto;padding:0 5%}header{background:#0b292e;color:#fff8e5;border-bottom:7px solid #f65439}nav,.actions{display:flex;gap:24px;align-items:center;flex-wrap:wrap}nav{justify-content:space-between;padding-block:20px;border-bottom:1px solid #53706c;font:bold 14px monospace}nav b{letter-spacing:.12em;color:#fcd66b}main,section{display:grid;grid-template-columns:1.25fr 1fr;gap:4%;align-items:center;padding-block:66px}h1{font:italic 900 clamp(48px,7vw,92px)/1 Arial,sans-serif;letter-spacing:-.055em;margin:18px 0 22px}h1 span{display:block;font:800 clamp(23px,3vw,35px)/1.45 sans-serif;letter-spacing:.04em;margin-top:12px}.badge{color:#85dcc2;font-weight:bold;font-size:14px}.actions{margin-top:26px;font-weight:bold}.btn{background:#ffcf57;color:#0b292e;padding:12px 20px;text-decoration:none;border-radius:4px;box-shadow:0 4px #b1781d}.btn:hover{background:#ffe49b}small{font-size:13px}svg{width:100%;height:auto}section{border-bottom:1px solid #a7b1a5;align-items:start;grid-template-columns:1fr 1fr;padding-block:44px}h2{font-size:25px;line-height:1.5;margin:0 0 16px}h2:before{content:'';display:inline-block;width:8px;height:21px;background:#ed5138;margin-right:12px;transform:skew(-15deg)}p{margin:10px 0}article{min-width:0}pre{padding:16px;background:#133338;color:white;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}ol{padding-left:1.5em}li{margin-bottom:12px}footer{font-size:13px;padding-block:30px}.guide{grid-template-columns:1fr}summary{cursor:pointer}code{overflow-wrap:anywhere}details{margin-top:18px;color:#adc9c5;font-size:13px}a:hover{color:#e65436}.btn:hover{color:#0b292e}@media(max-width:760px){main,section{grid-template-columns:1fr;gap:24px;padding-block:32px}svg{max-width:300px;justify-self:center}nav{font-size:12px;gap:10px}.actions{gap:16px}body{font-size:15px}}
+.shots{display:block}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:24px;margin-top:22px}figure{margin:0}figure a{display:block;background:#0b292e;outline-offset:4px}figure a:hover,figure a:focus-visible{outline:3px solid #ed5138}figure img{display:block;width:100%;height:auto}figcaption{font-weight:bold;margin-top:8px}figcaption span{color:#39716a;font:700 14px monospace;margin-right:12px}
 </style>
 <header>
 <nav><b>◉ &nbsp; EG / JP &nbsp; 01</b><a href="https://github.com/zarame0141/evil-genius-jp">GitHub でソースを見る ↗</a></nav>
 <main><article>
 <div class="badge">初代 Steam 英語版用　 /　非公式ファン翻訳</div>
 <h1>Evil Genius<span>日本語化パッチ</span></h1>
-<p>秘密基地の建設から世界征服まで、日本語で。<br>第2版の用語集を見直し、人物の能力や施設の使い方をより読みやすくしました。</p>
-<div class="actions"><a class="btn" download href="Evil-Genius-JP-2.zip">↓ パッチをダウンロード</a><a href="#install">導入手順へ</a></div>
-<p><small>v2.1.0　用語集改訂版　/　Windows　/　ZIP 約184 KB</small></p>
-<details><summary>SHA-256 を確認する</summary><code>4c2b8d579c64982cd8440ec252878ee58f6d1067c9d0ad84d18cfea9ed1f01e3</code></details>
+<p>秘密基地の建設から世界征服まで、日本語で。<br>ZIPの中身をゲームフォルダーに追加すれば、いつものSteamから日本語で遊べます。</p>
+<div class="actions"><a class="btn" download href="Evil-Genius-JP-3.zip">↓ パッチをダウンロード</a><a href="#install">導入手順へ</a><a href="#screenshots">ゲーム画面</a></div>
+<p><small>v3.0.0　フォルダー配置版　/　Windows　/　ZIP 約7.2 MiB</small></p>
+<details><summary>SHA-256 を確認する</summary><code>414df9d217fe5a5769cdce23b0b68977a188ff1589a96cb8a3c3e6c8086b31a3</code></details>
 </article>
 <svg viewBox="0 0 440 420" aria-hidden="true">
 <defs><clipPath id="o"><circle cx="220" cy="206" r="178"/></clipPath><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" stroke="#aecfc2" fill="none" opacity=".28"/></pattern></defs>
@@ -36,15 +37,21 @@
 <article><h2>日本語になる部分</h2>
 <p>メニュー、目標、世界各地の悪事、人物や設備の説明、研究通知、用語集などが対象です。用語集は全222ファイルを照合し、209ファイルの訳文を改訂しました。索引はカタカナ表示です。</p>
 <p>音声や動画、画像に焼き込まれた英語はそのままです。一部に機械翻訳を含みます。全編の進行やすべての解像度での表示は未確認です。</p>
-<a href="https://github.com/zarame0141/evil-genius-jp/releases/tag/v2.1.0">GitHub Releases を開く ↗</a></article></section>
+<a href="https://github.com/zarame0141/evil-genius-jp/releases/tag/v3.0.0">GitHub Releases を開く ↗</a></article></section>
+<section class="shots" id="screenshots"><h2>日本語版のゲーム画面</h2>
+<p>第3版を適用した初代『Evil Genius』の実際の画面です。画像を選ぶと原寸（1024 × 768）で開きます。</p>
+<div class="gallery">
+<figure><a href="menu.jpg"><img src="menu.jpg" alt="地球儀の横に並ぶ「新規ゲーム」「設定」などの日本語メニュー" width="1024" height="768" loading="lazy"></a><figcaption><span>01</span>メインメニュー</figcaption></figure>
+<figure><a href="hint.jpg"><img src="hint.jpg" alt="マクシミリアンの横に表示された資金調達のヒント" width="1024" height="768" loading="lazy"></a><figcaption><span>02</span>ロード中のヒント</figcaption></figure>
+<figure><a href="mission.jpg"><img src="mission.jpg" alt="基地を拡張するための目標が日本語で並ぶ画面" width="1024" height="768" loading="lazy"></a><figcaption><span>03</span>最初のミッション「悪の野望」</figcaption></figure>
+<figure><a href="glossary.jpg"><img src="glossary.jpg" alt="用語集の索引と操作バーの図解、日本語のボタン説明" width="1024" height="768" loading="lazy"></a><figcaption><span>04</span>用語集「メイン操作バー」</figcaption></figure>
+</div></section>
 <section class="guide" id="install"><article><h2>導入手順</h2>
-<p>Steam 英語版の初代『Evil Genius』と、ゲームをもう１本コピーできる空き容量が必要です。続編には対応していません。</p>
-<ol><li>Windows に <a href="https://www.python.org/downloads/windows/">Python 3.10 以降</a>、<a href="https://learn.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-on-windows">PowerShell 7</a>、<a href="https://fonts.google.com/noto/specimen/Noto+Sans+JP">Noto Sans JP</a> の通常ウェイトを用意します。</li>
-<li>ゲームを終了し、<a href="Evil-Genius-JP-2.zip" download>パッチのZIP</a>をゲームの外にある書き込み可能な専用フォルダーへ展開します。</li>
-<li>展開したフォルダーでターミナルを開き、以下のパスを実際のインストール先に合わせて実行します。
-<pre>py build.py "C:\Program Files (x86)\Steam\steamapps\common\Evil Genius"</pre></li>
-<li>「Verified」と表示されたら、展開先の <strong>Play-JP.cmd</strong> をダブルクリックします。ゲーム内の言語設定は English のままにしてください。</li></ol>
-<p>日本語版は展開先の１つ上にある「Evil Genius JP 2」に作成されます。既に同名のフォルダーがある場合は、セーブと既存のコピーを退避してください。元の英語版は Steam から起動できます。</p>
+<p>Windows 版の初代『Evil Genius』と約200 MBの空き容量が必要です。追加のソフトやフォントは不要です。</p>
+<ol><li>ゲームを終了し、Steam の言語設定を English にします。ライブラリで Evil Genius を右クリックし、「管理」から「ローカルファイルを閲覧」を選びます。</li>
+<li><a href="Evil-Genius-JP-3.zip" download>パッチのZIP</a>を展開し、中の <strong>DynamicResources</strong> と <strong>EvilGeniusJP</strong> を <strong>EvilGeniusLauncher.exe</strong> がある場所にコピーします。既存のフォルダーにファイルを追加してください。同名ファイルの上書きを求められたら、いったん中止して競合するファイルを退避してください。</li>
+<li>Steam から通常どおり起動します。旧版をお使いの方も、Steam の英語版に適用してください。</li></ol>
+<details style="color:inherit;font-size:1em"><summary>英語版に戻すには</summary><p>ゲームを閉じ、EvilGeniusJP/files.txt に記載された追加ファイルだけを取り除き、最後に EvilGeniusJP フォルダーを削除します。DynamicResources フォルダー自体は削除しないでください。退避したファイルがあれば元に戻します。</p></details>
 </article></section>
 <footer>非公式のファン制作パッチです。原作の権利は各権利者に帰属します。生成したゲームのコピーは再配布しないでください。<br><a href="https://github.com/zarame0141/evil-genius-jp/issues">不具合の報告・お問い合わせ ↗</a></footer>
 </html>

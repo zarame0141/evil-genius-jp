@@ -1,27 +1,25 @@
-# Evil Genius 日本語化パッチ
+# Evil Genius 日本語化パッチ v3.0.0
 
-Steam 英語版の初代『Evil Genius』用の非公式日本語化パッチです。第2版では用語集全222ファイルを見直し、209ファイルの訳文を修正しました。
+初代『Evil Genius』Steam 英語版用の非公式ファン翻訳です。第3版からゲームフォルダーに追加するだけで使えます。
 
-[紹介・導入ガイド](https://zarame0141.github.io/evil-genius-jp/) ／ [パッチのダウンロード](https://github.com/zarame0141/evil-genius-jp/releases/download/v2.1.0/Evil-Genius-JP-2.zip) ／ [動作確認の範囲と注意事項](README.txt)
+[パッチ ZIP](https://github.com/zarame0141/evil-genius-jp/releases/download/v3.0.0/Evil-Genius-JP-3.zip) ／ [スクリーンショットと導入手順](https://zarame0141.github.io/evil-genius-jp/#screenshots) ／ [取り外し方・注意事項](README.txt)
 
 ## 導入
 
-Windows、Python 3.10 以降、PowerShell 7、Noto Sans JP、インストール済みの Steam 英語版が必要です。
+1. ゲームを終了し、Steam の言語設定を English にします。
+2. ZIP を展開し、DynamicResources と EvilGeniusJP を EvilGeniusLauncher.exe と同じ場所にコピーします。既存のフォルダーに追加します。同名ファイルがある場合は上書きせず、先に退避してください。
+3. Steam から通常どおり起動します。旧版の専用ランチャーや別途フォントの導入は不要です。
 
-1. ゲームを終了し、パッチの ZIP をゲームの外にある書き込み可能な専用フォルダーに展開します。
-2. 展開先でターミナルを開き、下記のパスを実際のインストール先に合わせて実行します。
-3. 生成後に Play-JP.cmd を実行します。Steam からは引き続き英語版が起動します。
+メニュー、目標、悪事、研究、用語集などを翻訳しました。画像や動画内の英語、音声はそのままです。一部に機械翻訳を含みます。Windows の英語版コピーで起動、最初の目標、用語集を確認しました。全編や他の MOD との互換性は未確認です。
+
+## 開発者向け
+
+[ja.json](ja.json) に UTF-8 で訳文を収録しています。[build.py](build.py) は手元の原作の版を照合し、翻訳した表示用ファイルを出力します。[font.ps1](font.ps1) で Noto Sans JP から描画した独自ビットマップフォントを使います。[SIL OFL 1.1](OFL.txt) を参照してください。
+
+ZIP を再生成する場合のみ Windows、Python 3.10 以降、PowerShell 7、Noto Sans JP と未改造のゲームが必要です。作業用コピーで下記を実行すると docs 内の ZIP とチェックサムを更新します。
 
 ~~~powershell
 py build.py "C:\Program Files (x86)\Steam\steamapps\common\Evil Genius"
 ~~~
 
-## ソース構成
-
-- [build.py](build.py) は元データのハッシュを照合し、訳文とフォントを適用したゲームのコピーを作成します。
-- [font.ps1](font.ps1) はインストール済みの Noto Sans JP から字形を生成します。
-- [ja.json](ja.json) に UTF-8 の訳文を収録しています。編集時は識別子や変数、XML上の位置を維持してください。
-- [Play-JP.cmd](Play-JP.cmd) は生成したコピーの起動用です。
-- [docs](docs) は GitHub Pages の公開ファイルです。
-
-本パッチは非公式です。原作の権利は各権利者に帰属します。原作のプログラムや画像、フォント本体は含みません。生成したゲームのコピーは再配布しないでください。
+ゲームの権利は各権利者に帰属します。
